@@ -1,0 +1,62 @@
+address,symbol,name,decimals,chainId,logoURI
+0x9d275685dc284c8eb1c79f6aba7a63dc75ec890a,AAPLx,Apple xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/AAPLx.png
+0xc845b2894dbddd03858fd2d643b4ef725fe0849d,NVDAx,NVIDIA xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/NVDAx.png
+0x5621737f42dae558b81269fcb9e9e70c19aa6b35,MSFTx,Microsoft xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/MSFTx.png
+0x3557ba345b01efa20a1bddc61f573bfd87195081,AMZNx,Amazon xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/AMZNx.png
+0x96702be57cd9777f835117a809c7124fe4ec989a,METAx,Meta xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/METAx.png
+0xe92f673ca36c5e2efd2de7628f815f84807e803f,GOOGLx,Alphabet xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/GOOGLx.png
+0x38bac69cbbd28156796e4163b2b6dcb81e336565,AVGOx,Broadcom xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/AVGOx.png
+0x8ad3c73f833d3f9a523ab01476625f269aeb7cf0,TSLAx,Tesla xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/TSLAx.png
+0x12992613fdd35abe95dec5a4964331b1ee23b50d,BRK.Bx,Berkshire Hathaway xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/BRK.Bx.png
+0x167a6375da1efc4a5be0f470e73ecefd66245048,UNHx,UnitedHealth xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/UNHx.png
+0xeedb0273c5af792745180e9ff568cd01550ffa13,XOMx,Exxon Mobil xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/XOMx.png
+0xdb0482cfad4789798623e64b15eeba01b16e917c,JNJx,Johnson & Johnson xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/JNJx.png
+0xd9fc3e075d45254a1d834fea18af8041207dea0a,JPMx,JPMorgan Chase xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/JPMx.png
+0x2363fd1235c1b6d3a5088ddf8df3a0b3a30c5293,Vx,Visa xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/Vx.png
+0x19c41ea77b34bbdee61c3a87a75d1abda2ed0be4,LLYx,Eli Lilly xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/LLYx.png
+0xb365cd2588065f522d379ad19e903304f6b622c6,MAx,Mastercard xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/MAx.png
+0xa90424d5d3e770e8644103ab503ed775dd1318fd,PGx,Procter & Gamble xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/PGx.png
+0x766b0cd6ed6d90b5d49d2c36a3761e9728501ba9,HDx,Home Depot xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/HDx.png
+0xad5cdc3340904285b8159089974a99a1a09eb4c0,CVXx,Chevron xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/CVXx.png
+0x1ac765b5bea23184802c7d2d497f7c33f1444a9e,PFEx,Pfizer xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/PFEx.png
+0x17d8186ed8f68059124190d147174d0f6697dc40,MRKx,Merck xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/MRKx.png
+0xfbf2398df672cee4afcc2a4a733222331c742a6a,ABBVx,AbbVie xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/ABBVx.png
+0x36c424a6ec0e264b1616102ad63ed2ad7857413e,PEPx,PepsiCo xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/PEPx.png
+0xdcc1a2699441079da889b1f49e12b69cc791129b,KOx,Coca-Cola xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/KOx.png
+0x7aefc9965699fbea943e03264d96e50cd4a97b21,WMTx,Walmart xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/WMTx.png
+0x053c784cd87b74f42e0c089f98643e79c1a3ff16,CSCOx,Cisco xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/CSCOx.png
+0xf9523e369c5f55ad72dbaa75b0a9b92b3d8b147e,NVOx,Novo Nordisk xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/NVOx.png
+0x548308e91ec9f285c7bff05295badbd56a6e4971,ORCLx,Oracle xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/ORCLx.png
+0x15059c599c16fd8f70b633ade165502d6402cd49,LINx,Linde xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/LINx.png
+0x4a4073f2eaf299a1be22254dcd2c41727f6f54a2,CRMx,Salesforce xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/CRMx.png
+0x5d642505fe1a28897eb3baba665f454755d8daa2,AZNx,AstraZeneca xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/AZNx.png
+0xaf072f109a2c173d822a4fe9af311a1b18f83d19,TMOx,Thermo Fisher xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/TMOx.png
+0x314938c596f5ce31c3f75307d2979338c346d7f2,BACx,Bank of America xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/BACx.png
+0x89233399708c18ac6887f90a2b4cd8ba5fedd06e,ABTx,Abbott xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/ABTx.png
+0xa6a65ac27e76cd53cb790473e4345c46e5ebf961,NFLXx,Netflix xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/NFLXx.png
+0x80a77a372c1e12accda84299492f404902e2da67,MCDx,McDonald's xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/MCDx.png
+0xdba228936f4079daf9aa906fd48a87f2300405f4,DHRx,Danaher xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/DHRx.png
+0xd9913208647671fe0f48f7f260076b2c6f310aac,IBMx,International Business Machines xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/IBMx.png
+0xbc7170a1280be28513b4e940c681537eb25e39f4,CMCSAx,Comcast xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/CMCSAx.png
+0x0588e851ec0418d660bee81230d6c678daf21d46,MDTx,Medtronic xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/MDTx.png
+0x62a48560861b0b451654bfffdb5be6e47aa8ff1b,HONx,Honeywell xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/HONx.png
+0x02a6c1789c3b4fdb1a7a3dfa39f90e5d3c94f4f9,PMx,Philip Morris xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/PMx.png
+0xf8a80d1cb9cfd70d03d655d9df42339846f3b3c8,INTCx,Intel xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/INTCx.png
+0x03183ce31b1656b72a55fa6056e287f50c35bbeb,ACNx,Accenture xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/ACNx.png
+0x6d482cec5f9dd1f05ccee9fd3ff79b246170f8e2,PLTRx,Palantir xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/PLTRx.png
+0xae2f842ef90c0d5213259ab82639d5bbf649b08e,MSTRx,MicroStrategy xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/MSTRx.png
+0x50a1291f69d9d3853def8209cfb1af0b46927be1,APPx,AppLovin xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/APPx.png
+0xeaad46f4146ded5a47b55aa7f6c48c191deaec88,MRVLx,Marvell xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/MRVLx.png
+0xe1385fdd5ffb10081cd52c56584f25efa9084015,HOODx,Robinhood xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/HOODx.png
+0x214151022c2a5e380ab80cdac31f23ae554a7345,CRWDx,CrowdStrike xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/CRWDx.png
+0x3ee7e9b3a992fd23cd1c363b0e296856b04ab149,GSx,Goldman Sachs xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/GSx.png
+0xe5f6d3b2405abdfe6f660e63202b25d23763160d,GMEx,Gamestop xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/GMEx.png
+0x364f210f430ec2448fc68a49203040f6124096f0,COINx,Coinbase xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/COINx.png
+0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48,SPYx,SP500 xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/SPYx.png
+0xa753a7395cae905cd615da0b82a53e0560f250af,QQQx,Nasdaq xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/QQQx.png
+0xbd730e618bcd88c82ddee52e10275cf2f88a4777,VTIx,Vanguard xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/VTIx.png
+0x2380f2673c640fb67e2d6b55b44c62f0e0e69da9,GLDx,Gold xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/GLDx.png
+0xfdddb57878ef9d6f681ec4381dcb626b9e69ac86,TQQQx,TQQQ xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/TQQQx.png
+0x2f9a35ab5ddfbc49927bfdeab98a86c53dc6e763,AMBRx,AMBRx xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/AMBRx.png
+0xfebded1b0986a8ee107f5ab1a1c5a813491deceb,CRCLx,CRCLx xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/CRCLx.png
+0x521860bb5df5468358875266b89bfe90d990c6e7,DFDVx,DFDV xStock,18,1,https://xstocks-metadata.backed.fi/logos/tokens/DFDVx.png
